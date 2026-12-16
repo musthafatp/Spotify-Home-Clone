@@ -2,6 +2,8 @@
 
 Spotify home page clone built with HTML and CSS.
 
+**Live demo:** https://musthafatp.github.io/Spotify-Home-Clone/
+
 ## Tech stack
 
 - HTML
@@ -15,10 +17,14 @@ Spotify home page clone built with HTML and CSS.
 
 ## Getting started
 
-Clone this repository and open `index.html` in a browser, or serve the folder with any static file server:
+Clone this repository and open `index.html` in a browser, or visit the live demo above:
 
 ```bash
 git clone https://github.com/musthafatp/Spotify-Home-Clone.git
 cd Spotify-Home-Clone
 # open index.html in your browser
 ```
+
+## License
+
+No license file - this is a UI practice clone; Spotify trademarks and assets belong to their owners.
